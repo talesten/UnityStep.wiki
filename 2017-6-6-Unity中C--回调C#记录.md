@@ -3,6 +3,6 @@
 
 ```csharp
     public delegate void ServerCallBack(int clientID, IntPtr msgData,ushort size);
-        byte[] data = new byte[size];
-        Marshal.Copy(strMsg, data, 0, size);
+    byte[] data = new byte[size];
+    Marshal.Copy(strMsg, data, 0, size);
 ```
