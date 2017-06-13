@@ -1,5 +1,5 @@
 项目开发时,用到一个对给定gameobject插值变色的逻辑,但是gameobject可能在调用前已经销毁.这时调用肯定会**空引用**,但是加入`if(null==obj)`判断也会报错:
->MissingReferenceException: The object of type `GameObject` has been destroyed but you are still trying to access it.
+>MissingReferenceException: The object of type \`GameObject\` has been destroyed but you are still trying to access it.
 
 解释:
 >gameobject被销毁会调用绑定脚本的OnDestroy方法。
