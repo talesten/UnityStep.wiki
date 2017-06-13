@@ -6,10 +6,9 @@
 >在所绑定的脚本里不能用if(null == gameObject)或者if(null == transform)这样判断，这时对象已被销毁，不可继续访问，会报这个错>MissingReferenceException   
 
 解决办法:   
-1.在脚本内部判断`if(null == this)`   
 
-2.使用`GameObject.Find`   
-
+1.在脚本内部判断`if(null == this)`
+2.使用`GameObject.Find`
 3.`OnDestroy`里注册回调   
 
 ---
