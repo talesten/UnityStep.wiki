@@ -7,3 +7,5 @@
     byte[] data = new byte[size];
     Marshal.Copy(strMsg, data, 0, size);
 ```
+
+---
