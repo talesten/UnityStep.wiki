@@ -2,6 +2,7 @@
 2.C++回调C#种类型注意,如果C++和C#都使用string传值,那么只能传输字符串值,不能传二级制数据.必须使用如下方式才能传二进制数据
 
 ``` javascript ```
+
     public delegate void ServerCallBack(int clientID, IntPtr msgData,ushort size);
         byte[] data = new byte[size];
         Marshal.Copy(strMsg, data, 0, size);
