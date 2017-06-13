@@ -7,9 +7,9 @@
 
 解决办法:   
 
--  1.在脚本内部判断`if(null == this)`
--  2.使用`GameObject.Find`
--  3.`OnDestroy`里注册回调   
+1.  在脚本内部判断`if(null == this)`
+2.  使用`GameObject.Find`
+3.  `OnDestroy`里注册回调   
 
 ---
 觉得以上方法都不是很方便.最后自己想到个简单的办法.首先将gameobject放入list中管理.删除时给调用方法返回一个bool值作为判断
